@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: pod
+metadata:
+  name: mytest-pod
+spec:
+  containers:
+    - name: mydb-containers
+      image: mysql
+      ports:
+        - containerport: 3306
+      envForm:
+        - configMapRef:
+            name: config-pod-db
+        - secretRef:
+            name: db-secret-pod
+      volumeMount:
+        - name: mydb-va              
