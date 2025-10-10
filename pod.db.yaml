@@ -14,4 +14,5 @@ spec:
         - secretRef:
             name: db-secret-pod
       volumeMount:
-        - name: mydb-va              
+        - name: mydb-values
+                      
